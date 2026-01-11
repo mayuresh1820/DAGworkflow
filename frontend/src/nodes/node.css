@@ -1,0 +1,46 @@
+.node {
+  position: relative;
+  width: 220px;
+  background: var(--bg-node);
+  border: 1px solid var(--border-node);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+}
+
+.node-header {
+  padding: 6px 10px;
+  font-weight: 600;
+  border-bottom: 1px solid var(--border-node);
+}
+
+.node-body {
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.react-flow__handle {
+  width: 10px;
+  height: 10px;
+  background: var(--accent);
+  border: 2px solid #020617;
+}
+
+.react-flow__handle-left {
+  left: -5px;
+}
+
+.react-flow__handle-right {
+  right: -5px;
+}
+
+.variable-list {
+  margin-top: 6px;
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.variable-item {
+  line-height: 1.4;
+}

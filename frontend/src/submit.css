@@ -1,0 +1,19 @@
+.submit-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+}
+
+.submit-button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 8px 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submit-button:hover {
+  background: var(--accent-hover);
+}
